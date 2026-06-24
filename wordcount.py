@@ -7,6 +7,7 @@ def count_file(path):
     lines = text.splitlines()
     words = text.split()
     chars = len(text)
+    print(path)
     print(f"  lines: {len(lines)}")
     print(f"  words: {len(words)}")
     print(f"  chars: {chars}")
